@@ -45,6 +45,7 @@ A collection of **5 Python Tasks + 1 Bonus Project** focused on Python Programmi
 - Pandas
 - NumPy
 - Matplotlib
+- Scikit-learn
 - Google Colab
 
 ## Repository Structure
