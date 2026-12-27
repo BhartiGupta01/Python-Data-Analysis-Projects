@@ -15,19 +15,24 @@ A collection of **5 Python Tasks + 1 Bonus Project** focused on Python Programmi
 - Evaluated results using accuracy and a confusion matrix.
 
 ### Task 3: Used Car Price Prediction
-- Developed a model to predict used car prices.
-- Analyzed features such as brand, mileage, horsepower, and vehicle age.
-- Applied regression techniques for price prediction.
+- Built a Linear Regression model using **2,400 car records**.
+- Performed data cleaning, EDA, and feature encoding.
+- Evaluated using MAE, RMSE, and R².
+- **R² Score: 77.92%**
 
 ### Task 4: Scam Message Detector
-- Developed a system to identify scam and legitimate messages.
-- Used text preprocessing and feature extraction.
-- Evaluated predictions using accuracy and a confusion matrix.
+- Built a Logistic Regression model using **6,065 messages**.
+- Applied text preprocessing and TF-IDF vectorization.
+- Evaluated scam detection using precision, recall, and confusion matrix.
+- **Accuracy: 97.5% | Scam Precision: 91.6% | Scam Recall: 94.3%**
+- Identified an incorrectly classified scam message.
 
 ### Task 5: Student Placement Predictor
-- Developed a model to predict student placement outcomes.
-- Analyzed CGPA, internships, and communication scores.
-- Evaluated results using classification metrics.
+- Built a Logistic Regression model using **1,500 student records**.
+- Analyzed CGPA, communication, internships, and backlogs.
+- Evaluated using accuracy, precision, recall, and F1-score.
+- **Accuracy: 82.33%**
+- Sample prediction: **Placed (98.62% probability)**
 
 ### Bonus Project: Chat With Your Data
 - Developed an interactive application to ask questions about CSV datasets.
